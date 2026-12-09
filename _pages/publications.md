@@ -365,12 +365,6 @@ B.S. thesis, National University of Engineering (UNI), Lima, Peru.
 <br>
 ## **<u>REPORTS</u>**
 
-> 13\.
-<u>Katuwal, S.</u>, and **Pretell, R.** (2026). 
-*Assessment of vertical amplification in layered media.*
-Prepared for the Council on Vertical Urbanism (CVU). July 2026. 
-
-
 > 12\.
 <u>Katuwal, S.</u>, and **Pretell, R.** (2026). 
 *P-SV wave propagation for modeling vertical amplification in layered media.*
@@ -447,6 +441,16 @@ Mosalam, K., Kijewski-Correa, T., Hassan, W., Archbold, J., Marshall, J., Mavroe
 *STEER – EERI Alaska earthquake: Preliminary virtual assessment team (P-VAT) joint report.* 
 DesignSafe-CI. 
 [https://doi.org/10.17603/DS2MQ38](https://doi.org/10.17603/DS2MQ38){:target="_blank" rel="noopener"}
+
+
+<br>
+## **<u>OTHER PUBLICATIONS</u>**
+
+> 1\.
+<u>Katuwal, S.</u>, and **Pretell, R.** (2026).
+"The overlooked component in seismic design: addressing vertical ground shaking."
+*Vertical Urbanism* 8(III): 82–89.
+**[[Open access]](/papers/2026_Katuwal_Pretell_TheOverlookedComponent_CVU.pdf){:target="_blank" rel="noopener"}**
 
 
 <br>
