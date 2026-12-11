@@ -15,10 +15,10 @@ author_profile: true
 *Under review.* 
 
 
-> 
+> 14\.
 <u>Katuwal, S.</u>, and **Pretell, R.** 
 “Unified analytical solutions for inclined SH, P, and SV waves: Vertical site response analysis.” *Earthquake Spectra*. 
-*Under review.* 
+*Accepted.* 
 
 
 > 13\.
